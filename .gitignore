@@ -1,0 +1,26 @@
+# Java
+*.class
+target/
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
